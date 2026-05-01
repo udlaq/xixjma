@@ -1,39 +1,39 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>2048 增强版 - 音效·振动·星空背景</title>
-    <style>
-        /* 基础样式 + 星空背景 */
-        * {
-            box-sizing: border-box;
-            user-select: none;
-            touch-action: manipulation;
+<！doctype 超文本标记语言>
+<超文本标记语言 朗="zh-CN">
+<头>
+    <元 字符集="UTF-8">
+    <元 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0，用户可缩放=无">
+    <标题>2048 增强版 - 音效·振动·星空背景</标题>
+    <风格>
+/* 基础样式 + 星空背景 */
+* {
+            箱体尺寸: 边框框;
+            用户选择: 没有一个;
+            触摸动作: 操纵;
         }
-        body {
-            margin: 0;
-            min-height: 100vh;
-            background: radial-gradient(ellipse at 20% 30%, #0a0f2a, #030617);
-            font-family: 'Clear Sans', 'Segoe UI', Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-            position: relative;
-            overflow-x: hidden;
+身体 {
+边缘: 0;
+最小高度：100vh；
+背景: 径向梯度(椭圆 在 20% 30%，#0a0f2a，#030617);
+字体系列：'清除无'，'Segoe UI，Arial，无衬线；
+显示：弯曲；
+justify-content：中心；
+            对齐项目: 中心;
+填料：20px；
+            位置: 相对的;
+overflow-x：隐藏的；
         }
         /* 动态粒子层（星星） */
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                radial-gradient(2px 2px at 20px 30px, #fff, rgba(0,0,0,0)),
-                radial-gradient(1px 1px at 70px 120px, #f8f, rgba(0,0,0,0)),
+        身体::在……之前 {
+            内容: '';
+            位置: 确定的;
+            顶端: 0;
+            左: 0;
+            宽度: 100%;
+            高度: 100%;
+            背景图象: 
+                径向梯度(2PX 2PX 在 20PX 30PX，#fff，RGBA(0,0,0,0)),
+                径向梯度(1PX 1PX 在 70PX 120PX，#F8F，RGBA(0,0,0,0)),
                 radial-gradient(3px 2px at 40px 70px, #ffd966, rgba(0,0,0,0)),
                 radial-gradient(1px 2px at 90px 200px, #7bc5ff, rgba(0,0,0,0));
             background-repeat: no-repeat;
